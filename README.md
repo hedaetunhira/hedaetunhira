@@ -1,5 +1,5 @@
 # Mst. Hedaetun Nahar Hira
-# Hi, I'm Mst. Hedaetun Nahar Hira  👋
+# Hi, I'm  Hira  👋
 
 🎓 Agricultural Science Student
 
