@@ -31,8 +31,8 @@ I am an Agricultural Science student with research interests in Precision Agricu
 
 ### Statistical Analysis
 
-- SPSS
-- Statistix 10
+- IBM SPSS
+- Statistix 10.0
 - Microsoft Excel
 
 ### Programming
@@ -89,14 +89,61 @@ Documentation of research data, methodology, and findings.
 ---
 ## Current Research
 
-### Effect of Gibberellic Acid (GA₃) and Salicylic Acid (SA) on Mungbean
+### Temperature-Driven Changes in the Biology, Distribution and Pest Severity of Fall Armyworm (Spodoptera frugiperda): A Systematic Review and Meta-analysis
 
 Research areas include:
 
-- Growth parameters
-- Yield attributes
-- Physiological responses
+- Entomology
+- Insect Ecology
+- Crop Protection
+- Integrated Pest Management (IPM)
+- Pest Risk Assessment
+- Agricultural Sustainability
+- Meta-analysis
+- Food Security
+
+### Precision Agriculture Technologies in Bangladesh: A PRISMA 2020 Systematic Review of Adoption Status, Yield and Economic Outcomes, Barriers, and Future Directions
+
+Research areas include: 
+
+- precision-agriculture 
+- smart-farming
+- digital-agriculture
+- Bangladesh-agriculture
+- Technology-adoption
+- Iot
+- Remote-sensing
+- Gis
+- Systematic-review
+- Prisma-2020
+- Sustainable-agriculture
+
+  ### Enhancing Salinity Tolerance in Wheat Using Exogenous Application of GA3 and Silicon
+
+  Research areas include:
+  
+  -Growth parameter
+  - Photosynthetic pigments
+  - Water status
+  - Canopy temperature
+  - Cell membrane stability
+  - Yield and yield attributes 
+
+### Effect of Gibberellic Acid (GA₃) and Salicylic Acid (SA) on Mungbean ( Vigna mungo L.)
+
+Research areas include:
+
 - Statistical analysis using RCBD design
+- Data visualization
+- Paper writing 
+
+### Evaluation of Foliar Application of Zinc and Boron Concentrations on Morpho-Physiological Traits, Seed Yield, and Yield Components of Mungbean (Vigna radiata L.)
+
+Research areas include:
+
+- Statistical analysis using RCBD design
+- Data visualization
+- Paper writing 
 ---
 ### Publications
 ### Conference Paper
