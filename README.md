@@ -122,7 +122,7 @@ Research areas include:
 
   Research areas include:
   
-  -Growth parameter
+  - Growth parameter
   - Photosynthetic pigments
   - Water status
   - Canopy temperature
